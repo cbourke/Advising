@@ -16,11 +16,24 @@ Software Engineering major.
 
 ## Accelerated Master Program
 
+* Also referred to as a 4 + 1 program
 * Information: <https://graduate.unl.edu/academics/programs/accelerated-masters>
+  * CS: <https://computing.unl.edu/accelerated-masters-cs/>
+  * CE: <https://computing.unl.edu/accelerated-masters-ce/>
 * The Office of Graduate Studies handles graduate course registration for undergraduate students.
   Students should be referred to the **Enrollment Heading** at
   <https://graduate.unl.edu/academics/programs/accelerated-masters>; requests are
   handled by Grad Studies.
+* Finances:
+  * https://financialaid.unl.edu/accelerated-programs
+  * A student in a 4 + 1 program **is an undergraduate student** until they
+    graduate (then they become a graduate student)
+  * "The aid an undergraduate student receives as an undergraduate student is
+    the same as when they are an undergraduate student on the accelerated
+    master’s pathway."
+  * Financial aid (FAFSA, GI) applies to a 4+1 program
+  * Scholarships: most likely, but may vary
+
 
 ## Pass/No Pass Rules
 
@@ -143,3 +156,7 @@ courses to count toward a computing degree.  Specifically:
   computing degree: MATH 428, MATH 432, MATH 433, MATH 439, MATH 450, MATH 452
   * The following CSCE courses may count toward a Math degree: CSCE 421,
   CSCE 423, CSCE 424, CSCE 428, CSCE 463
+
+In addition, taking CSCE 440 (Numerical Analysis) counts **both** as a
+CSCE 4xx technical elective **and** as an upper level course for the [Mathematics
+**minor**](https://catalog.unl.edu/undergraduate/arts-sciences/mathematics/#minortext).
