@@ -1,6 +1,6 @@
 
 # Any development files
-dev//
+dev
 
 # MacOS
 .DS_Store
