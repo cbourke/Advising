@@ -135,6 +135,14 @@ they are changing to.
     may be shared with students that outlines the process for registering
     for internships.
 
+## Full/Part Time Status
+
+* Full time status is a minimum of 12 credit hours per fall/spring semester
+* A student in their final semester may take less than 12 credit hours:
+  * Domestic students: have them notify Husker Hub
+  * International: must complete a "Reduced Course Load" form on the ISSO website (due to visa status)
+  
+
 ## Substitutions
 
 Substitutions can generally be made for any requirement.  Simple examples include:
