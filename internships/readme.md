@@ -29,3 +29,12 @@ If the student wishes to work with a faculty member on research related opportun
 4. If the student requires a CPT form that lists CSCE 495 as the course for the CPT, then they need to fill it out completely, and send it to me as an editable pdf where I will insert my signature and send it back to them.
 
 5. Any forms through the ISSO, that involve immigration, go through the advising staff, not me.
+
+## Substitutions
+
+* Students should make every reasonable effort to secure an internship as early as possible in their matriculation.  If an advisor determines that a student is not able to reasonably secure an internship despite documented efforts, substitutions may be granted for:
+  * A Teaching Assistant or Learning Assistant position
+  * A UCARE or related research project
+  * Substantial involvement in a project for a non-profit
+  * Other reasonable substitutions as determined by an advisor
+* The SoC Curriculum Committee voted in favor of allowing substitutions on 2026-02-13

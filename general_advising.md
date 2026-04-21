@@ -129,11 +129,7 @@ they are changing to.
 
 ## Internships
 
-  * Bhuvana Gopal <bhuvana.gopal@unl.edu> manages all internship credits
-    for all majors
-  * A PDF document ([CSCE495-enrollmentProcess.pdf](./documents/CSCE495-enrollmentProcess.pdf))
-    may be shared with students that outlines the process for registering
-    for internships.
+* See [Internships](./internships)
 
 ## Full/Part Time Status
 
@@ -141,7 +137,7 @@ they are changing to.
 * A student in their final semester may take less than 12 credit hours:
   * Domestic students: have them notify Husker Hub
   * International: must complete a "Reduced Course Load" form on the ISSO website (due to visa status)
-  
+  * Students should confirm with any scholarships or grants that less than full time still qualifies them
 
 ## Substitutions
 

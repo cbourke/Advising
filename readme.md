@@ -11,14 +11,14 @@ Group.
 
 All members of the SoC Advising group are on the Office 365 group,
 `UNL-soc-advising-group`.  You can send questions or start discussions by
-emailing <UNL-soc-advising-group@365groups.unl.edu>.  Note that a copy of
+emailing <unl-soc-advising-group@uofnebraska.onmicrosoft.com>.  Note that a copy of
 your email will be sent to the entire group.
 
 For any question or issues that the group or the resources in this repository
 do not address, advisors can direct questions to
 
-Amanda Bergeron-Bauer  
-<abergeron2@unl.edu>  
+Nicole Franta
+<nicole.franta@unl.edu>  
 Director of Advising  
 [Engineering Student Services](https://engineering.unl.edu/undergraduate-programs/contact-ess/)
 
