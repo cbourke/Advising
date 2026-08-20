@@ -65,7 +65,6 @@ students.
   and talk about it in interviews.
 
 
-
 # Processes
 
 ## Adding/Removing Minors
@@ -164,3 +163,15 @@ courses to count toward a computing degree.  Specifically:
 In addition, taking CSCE 440 (Numerical Analysis) counts **both** as a
 CSCE 4xx technical elective **and** as an upper level course for the [Mathematics
 **minor**](https://catalog.unl.edu/undergraduate/arts-sciences/mathematics/#minortext).
+
+# Stellic
+
+* As of fall 2026, Stellic (<stellic.unl.edu>) will the be system advisors and
+  students use for degree planning and audits.  Students will also be using
+  Stellic for enrollment.
+
+## Resources
+
+* [Stellic For Avisors](https://registrar.unl.edu/faculty-and-staff/stellic/stellic-advisors/)
+  * [Advisor Resources/Tutorials](https://registrar.unl.edu/faculty-and-staff/stellic/stellic-advisors/stellic-advisor-resources/)
+* [Creating Reports](https://registrar.unl.edu/stellic-advisor-resources/reports/)
