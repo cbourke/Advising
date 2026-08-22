@@ -166,7 +166,7 @@ CSCE 4xx technical elective **and** as an upper level course for the [Mathematic
 
 # Stellic
 
-* As of fall 2026, Stellic (<stellic.unl.edu>) will the be system advisors and
+* As of fall 2026, Stellic (<https://stellic.unl.edu>) will the be system advisors and
   students use for degree planning and audits.  Students will also be using
   Stellic for enrollment.
 
