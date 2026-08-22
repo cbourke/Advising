@@ -17,9 +17,9 @@
 
 ## Additional Notes
 
-For any information regarding internships, consult with Bhuvana Gopal <bhuvana.gopal@unl.edu>
+For any information regarding internships, consult with Dr. Stephen Scott <sscott2@unl.edu>
 
-1. If the company that the student wants to intern with is not listed in the dropdown on the portal website mentioned in the attached pdf, please have the student reach out to (<bhuvana.gopal@unl.edu>) with the company name and full mailing address including zip code, and I will add it to the list. Once I do so they can proceed with the steps outlined in the pdf.
+1. If the company that the student wants to intern with is not listed in the dropdown on the portal website mentioned in the attached pdf, please have the student reach out to <sscott2@unl.edu> with the company name and full mailing address including zip code, and I will add it to the list. Once I do so they can proceed with the steps outlined in the pdf.
 
 2. Regardless of what the duration of their internship is for the summer, starting Summer of 2024, we only have one 5 week session of CSCE 495 we offer. Students who have internships with varying durations can contact me by email and I can work with them on ensuring that their academic contract is met correctly.
 
