@@ -138,6 +138,16 @@ they are changing to.
   * International: must complete a "Reduced Course Load" form on the ISSO website (due to visa status)
   * Students should confirm with any scholarships or grants that less than full time still qualifies them
 
+### Final Semester
+
+During the final semester prior to graduation, students may take less than
+12 credit hours.  They simply register for only the classes they plan to take
+and once the semester starts, OSFA sends a to-do item for their enrollment
+plans. Students can indicate on that form that they are graduating. Any
+financial aid and scholarships that can be prorated will be.  Students
+are responsible for verifying that scholarships/financial aid conditions
+allow this as well.
+
 ## Substitutions
 
 Substitutions can generally be made for any requirement.  Simple examples include:
