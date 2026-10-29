@@ -148,6 +148,13 @@ financial aid and scholarships that can be prorated will be.  Students
 are responsible for verifying that scholarships/financial aid conditions
 allow this as well.
 
+**International Students**: International students must fill out the 
+_Reduced Course Load_ form on the [https://global.unl.edu/isso/student-forms/](ISSO form website).
+This allows them to get authorization to enroll in less than full-time
+due to it being their last semester. They must be enrolled already to
+fill out this form.
+
+
 ## Substitutions
 
 Substitutions can generally be made for any requirement.  Simple examples include:
